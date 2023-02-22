@@ -1,0 +1,4 @@
+## Find a psychologist, Business POV – BPMN
+The design below is described in a detailed view, using the BPMN notation, the action “find a psychologist”. Action is designed from a business's POV. The diagram describes the businesses which initialize the system by checking a psychologist from their list and then they have the opportunity to send a message directly to them or fill and send a contract to them. Depending on business decisions users can receive and send back messages or can also approve or reject any contract offered by any business. In cases where the contract is accepted by both parties, the payment is done by the business for as many accounts as it needs for its employees. The system then generates access for each of the account businesses paid. A psychologist is connected with these accounts directly and can execute its privileges.
+
+![BPMN](https://user-images.githubusercontent.com/59780589/220661782-d44ec647-7ff9-4c0c-9eb6-2be41fb807db.PNG)
